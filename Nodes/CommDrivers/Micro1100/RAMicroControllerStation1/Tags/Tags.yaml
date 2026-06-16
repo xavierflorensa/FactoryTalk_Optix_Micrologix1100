@@ -1,0 +1,11 @@
+Name: Tags
+Type: FolderType
+Children:
+- Name: ElmeuTag1100
+  Type: MicroControllerTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "N7:0"

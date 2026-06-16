@@ -1,0 +1,57 @@
+Project:
+ Name: FactoryTalk_Optix_Micrologix1100
+ GUID: 222201ece80daa95a825f29a9c9af8e7
+ ProjectNamespaceIndex: 20
+ DisplayName: ''
+ Description: ''
+ Company: ''
+ Copyright: ''
+ FormatVersion: 1
+ ProductVersion: 1.7
+ CoreVersion: 5.0
+ Dependencies:
+  3:
+   Uri: 'urn:FTOptix:CommunicationDriver'
+   Module: FTOptix.CommunicationDriver
+   Version: 3.0
+  5:
+   Uri: 'urn:FTOptix:CoreBase'
+   Module: FTOptix.CoreBase
+   Version: 6.1
+  7:
+   Uri: 'urn:FTOptix:UI'
+   Module: FTOptix.UI
+   Version: 21.2
+  9:
+   Uri: 'urn:FTOptix:Retentivity'
+   Module: FTOptix.Retentivity
+   Version: 1.0
+  11:
+   Uri: 'urn:FTOptix:HMIProject'
+   Module: FTOptix.HMIProject
+   Version: 9.0
+  13:
+   Uri: 'urn:FTOptix:WebUI'
+   Module: FTOptix.WebUI
+   Version: 2.0
+  15:
+   Uri: 'urn:FTOptix:MicroController'
+   Module: FTOptix.MicroController
+   Version: 3.1
+  17:
+   Uri: 'urn:FTOptix:NativeUI'
+   Module: FTOptix.NativeUI
+   Version: 3.3
+ Statistics:
+  TotalNodeCount: 219
+  Objects: 90
+  ObjectTypes: 1
+  Variables: 128
+  VariableTypes: 0
+  DataTypes: 0
+  Methods: 0
+  References: 12
+  ReferenceTypes: 0
+  Files: 26
+ Nodes:
+ - File: Nodes/FactoryTalk_Optix_Micrologix1100.yaml
